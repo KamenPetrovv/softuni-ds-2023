@@ -1,0 +1,58 @@
+category;meal name;price
+appetizers; Southern Fried Quail with Greens, Huckleberries, Pecans & Blue Cheese;14.00
+appetizers;APPETIZERS Park Avenue Cafe Chopped Salad Goat Feta Cheese, Ni¢oise Olives, Marinated White Anchovies, Aged Balsamic Vinegar;12.75
+appetizers;Smoked Salmon & Pastrami Salmon™ with Blini, Quail Eggs & Horseradish Créme Fraiche;15.50
+appetizers;Artichoke Ravioli Tomato, Citrus, Frisée;12.75
+appetizers;Salad of Mixed Organic Greens with Vine Ripened Tomatoes & Fresh Herbs;9.75
+appetizers;Tasting of Petite Appetizers;16.00
+appetizers;Country Salad with Walnuts & Coach Farms Goat Cheese;12.75
+appetizers;Tuna & Salmon Tartare with Osetra Caviar;14.50
+appetizers;Handmade Cavatelli with Wild Mushrooms & White Truffle Oil;14.50
+appetizers;Caramelized Sweetbread Tartlette with Black Truffles & Onions;12.50
+appetizers;Foie Gras "Hot & Cold" Sautéed with Raisin, Pecan & Oatmeal Tart Chilled with Roasted Beet & Mushroom Salad;17.50
+appetizers;Black & White Bean Soup with Spicy Shrimp Quesadilla;11.50
+shellfish by the piece;Atlantic Oysters;2.25
+shellfish by the piece;Littleneck Clams;2.00
+shellfish by the piece;Jumbo Shrimp;4.25
+shellfish by the piece;1 Ib Chilled Lobster;14.50
+shellfish by the piece;v1/4 1b.Colossal Crab Meat;13.75
+shellfish by the piece;Shellfish Platter;21.00
+entreés;Horseradish Crusted Canadian Salmon Potato Fritters, Marinated Cucumbers Chive Vinaigrettev;27.00
+entreés;Sautéed Prawns with Mushroom Tortellini, Grilled Tomato Vinaigrette & Sweet Corn;29.50
+entreés;Mustard Crusted Tuna Teriyaki;29.75
+entreés;Pan Roasted Atlantic Cod with Potato, Leek & Crab Home-fries;29.50
+entreés;Lobster Steak with Hash-Brown Potatoes Lemon Brown Butter;42.00
+entreés;Swordchop™ with Tomato Ditalini & Lemon Broth (Market Availability);34.50
+entreés;Mrs. Ascher's Steamed Vegetable Torte;19.50
+entreés;Onion Crusted Roast Organic Chicken with Whipped Potatoes;26.50
+entreés;Duck, Duck, Duck ! " Breast," "Meatloaf & "Foie Gras Corn Cake";29.50
+entreés;Rack of Lamb with Lamb Shank Ravioli Roasted Tomatoes, Broccoli Rabe, Minted Balsamic Vinegar;30.50
+entreés;Veal Chop with Wild Mushrooms. & Potato Gnocchi;34.50
+entreés;Grilled Dry Aged Rib Eye Steak;34.50
+side dishes;French Fries with Truffle Mayonnaise;8.50
+side dishes;Creamed Spinach & Leeks;8.50
+side dishes;Bamboo Steamed Vegetables;8.50
+side dishes;David Burke's Whipped Potatoes;8.50
+side dishes;Wild Mushroom Hash;8.50
+
+Wine by the Glass
+Champagne, Taittinger “Cuvee Prestige”, Brut NV France 12.75
+Wine of the Day 15.00 8.00
+Chardonnay, Logan “Sleepy Hollow Vineyard”, 1998, Monterey 13.00 7.00
+Sauvignon Blanc, Goldwater “Dog Point”, 1999, NZ (Wine Spectator Rating 90) 11.50 6.00
+Chenin Blanc, Foxen, 1999, Santa Barbara 11.00 6.00
+Pinot Grigio, 1999, Danzante, Italy (Frescobaldi/Mondavi) 9.00 5.00
+Chateau de Pocé, Touraine, 1999, Sauvignon 7.75 4.00
+Merlot, Franciscan, Oakville Estate, 1997, Napa 12.75 7.00
+Syrah, McDowell, 1998, Mendocino 9.50 5.00
+Pinot Noir, David Bruce, 1999, “Central Coast” 13.50 7.00
+Zinfandel, Cline “Old Vines”, 1999, Contra Costa 12.00 6.00
+Cabernet Sauvignon, Farallon, 1997, North Coast 8.75 4.50
+Vino Nobile di Montepulciano, Il Faggeto, 1997, Tuscany 13.25 7.00
+Chateau, Bel Air, “Haut Médoc”, 1997, Bordeaux 9.75 5.00
+
+Flights
+The Bull’s Flight David Bruce Pinot Noir, Cline “Old Vines”Zinfandel, Wine of the Day 20.00
+The Frog’s Flight Foxen Chenin Blanc, Logan Chardonnay, Danzante Pinot Grigio 16.00
+Mix & Match Flight Franciscan Merlot, McDowell Syrah, Cline “Old Vines” Zinfandel 16.00
+2001 The Vertical Limit 1/2 bottle of 95, 96, 97 Opus One (3 1/2 Bottles) 200.10
